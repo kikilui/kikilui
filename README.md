@@ -6,8 +6,8 @@ Your local AI assistant. Chat, voice, pictures, 3D, coding and games, tailored t
 
 Downloads and updates will appear in Releases.
 
-Site: https://kikilui.com
+<b>Site:</b> https://kikilui.com
 
-Android: https://kikilui.app
+<b>Android:</b> https://kikilui.app
 
 All rights reserved.
