@@ -1,16 +1,13 @@
-## Hi there 👋
+# Kikilui
 
-<!--
-**kikilui/kikilui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PC Kikilui is in development.
 
-Here are some ideas to get you started:
+Your local AI assistant. Chat, voice, pictures, 3D, coding and games, tailored to your PC. Your history stays on your computer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Downloads and updates will appear in Releases.
+
+Site: https://kikilui.com
+
+Android: https://kikilui.app
+
+All rights reserved.
