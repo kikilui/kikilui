@@ -3,13 +3,13 @@
 Kiki is an assistant that runs on your own Windows PC. This repository
 holds PC releases and this page. It does not promise source code.
 
-Kiki 0.1.27 is for 64-bit Windows (x64).
-Release page: https://github.com/kikilui/kikilui/releases/tag/v0.1.27
-Installer: https://github.com/kikilui/kikilui/releases/download/v0.1.27/KikiSetup-0.1.27.exe
+Kiki 0.1.28 is for 64-bit Windows (x64).
+Release page: https://github.com/kikilui/kikilui/releases/tag/v0.1.28
+Installer: https://github.com/kikilui/kikilui/releases/download/v0.1.28/KikiSetup-0.1.28.exe
 
-`KikiSetup-0.1.27.exe` is 160,379,519 bytes (about 160.4 MB). Its
+`KikiSetup-0.1.28.exe` is 160,387,973 bytes (about 160.4 MB). Its
 SHA-256 is
-`b93afd1238107c1aeebf2861ab9303426f232dc42c2b9cada2eff35f42355fe1`.
+`2199d6a30ed7cc46947ffca9c020328409ee1e0c5b6468ded1fc1a1f24c1f12b`.
 
 The installer is unsigned. Windows SmartScreen may say "unknown
 publisher". The release has SHA-256 checksums only and no release
@@ -26,7 +26,11 @@ catalog entries for voice, pictures, 3D, video, music, browser use,
 and PC control. PC control is off unless an admin turns it on. A brain
 should only be called ready after a real reply and tool test.
 
-0.1.27 is early. One isolated test passed the core path with an existing
+0.1.28 fixes a game job asking again after you gave it a name, and
+pale Activity text that was hard to read. The name fix was tested in
+the sandbox; a full live game-building drive is still unproven.
+
+0.1.28 is an early prerelease. One isolated test passed the core path with an existing
 Qwen4 brain on one Windows PC. Fresh downloads, voice, pictures, 3D,
 video, music, browser use, phone features, the vault, admin prompts, a
 real GitHub update, a fresh PC, and other hardware are still unproven.
