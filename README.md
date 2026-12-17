@@ -3,13 +3,13 @@
 Kiki is an assistant that runs on your own Windows PC. This repository
 holds PC releases and this page. It does not promise source code.
 
-Kiki 0.1.29 is for 64-bit Windows (x64).
-Release page: https://github.com/kikilui/kikilui/releases/tag/v0.1.29
-Installer: https://github.com/kikilui/kikilui/releases/download/v0.1.29/KikiSetup-0.1.29.exe
+Kiki 0.1.30 is for 64-bit Windows (x64).
+Release page: https://github.com/kikilui/kikilui/releases/tag/v0.1.30
+Installer: https://github.com/kikilui/kikilui/releases/download/v0.1.30/KikiSetup-0.1.30.exe
 
-`KikiSetup-0.1.29.exe` is 160,409,338 bytes (about 160.4 MB). Its
+`KikiSetup-0.1.30.exe` is 160,430,761 bytes (about 160.4 MB). Its
 SHA-256 is
-`71e61fb891549a0697d74e65e7a1e330cbdc5ae60a59c68d074bd0f30e819690`.
+`33553ed791ba1d89f293433a283238d70c0ea33aab164820c4a4c6ba4a987a4b`.
 
 The installer is unsigned. Windows SmartScreen may say "unknown
 publisher". The release has SHA-256 checksums only and no release
@@ -26,10 +26,10 @@ catalog entries for voice, pictures, 3D, video, music, browser use,
 and PC control. PC control is off unless an admin turns it on. A brain
 should only be called ready after a real reply and tool test.
 
-0.1.29 fixes one requested picture showing up repeated in the chat
-card, and stops a second brain engine starting beside a slow one.
+0.1.30 fixes the same brain being listed more than once in Settings
+and other brain lists. One brain now shows once, and the counts agree.
 
-0.1.29 is an early prerelease. Fresh downloads, voice, pictures, 3D,
+0.1.30 is an early prerelease. Fresh downloads, voice, pictures, 3D,
 video, music, browser use, phone features, the vault, admin prompts, a
 real GitHub update, a fresh PC, and other hardware are still unproven.
 Read the release notes before installing.
