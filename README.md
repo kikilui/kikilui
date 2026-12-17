@@ -3,13 +3,13 @@
 Kiki is an assistant that runs on your own Windows PC. This repository
 holds PC releases and this page. It does not promise source code.
 
-Kiki 0.1.28 is for 64-bit Windows (x64).
-Release page: https://github.com/kikilui/kikilui/releases/tag/v0.1.28
-Installer: https://github.com/kikilui/kikilui/releases/download/v0.1.28/KikiSetup-0.1.28.exe
+Kiki 0.1.29 is for 64-bit Windows (x64).
+Release page: https://github.com/kikilui/kikilui/releases/tag/v0.1.29
+Installer: https://github.com/kikilui/kikilui/releases/download/v0.1.29/KikiSetup-0.1.29.exe
 
-`KikiSetup-0.1.28.exe` is 160,387,973 bytes (about 160.4 MB). Its
+`KikiSetup-0.1.29.exe` is 160,409,338 bytes (about 160.4 MB). Its
 SHA-256 is
-`2199d6a30ed7cc46947ffca9c020328409ee1e0c5b6468ded1fc1a1f24c1f12b`.
+`71e61fb891549a0697d74e65e7a1e330cbdc5ae60a59c68d074bd0f30e819690`.
 
 The installer is unsigned. Windows SmartScreen may say "unknown
 publisher". The release has SHA-256 checksums only and no release
@@ -26,12 +26,10 @@ catalog entries for voice, pictures, 3D, video, music, browser use,
 and PC control. PC control is off unless an admin turns it on. A brain
 should only be called ready after a real reply and tool test.
 
-0.1.28 fixes a game job asking again after you gave it a name, and
-pale Activity text that was hard to read. The name fix was tested in
-the sandbox; a full live game-building drive is still unproven.
+0.1.29 fixes one requested picture showing up repeated in the chat
+card, and stops a second brain engine starting beside a slow one.
 
-0.1.28 is an early prerelease. One isolated test passed the core path with an existing
-Qwen4 brain on one Windows PC. Fresh downloads, voice, pictures, 3D,
+0.1.29 is an early prerelease. Fresh downloads, voice, pictures, 3D,
 video, music, browser use, phone features, the vault, admin prompts, a
 real GitHub update, a fresh PC, and other hardware are still unproven.
 Read the release notes before installing.
