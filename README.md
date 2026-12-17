@@ -3,13 +3,13 @@
 Kiki is an assistant that runs on your own Windows PC. This repository
 holds PC releases and this page. It does not promise source code.
 
-Kiki 0.1.33 is for 64-bit Windows (x64).
-Release page: https://github.com/kikilui/kikilui/releases/tag/v0.1.33
-Installer: https://github.com/kikilui/kikilui/releases/download/v0.1.33/KikiSetup-0.1.33.exe
+Kiki 0.1.34 is for 64-bit Windows (x64).
+Release page: https://github.com/kikilui/kikilui/releases/tag/v0.1.34
+Installer: https://github.com/kikilui/kikilui/releases/download/v0.1.34/KikiSetup-0.1.34.exe
 
-`KikiSetup-0.1.33.exe` is 160,472,067 bytes (about 160.5 MB). Its
+`KikiSetup-0.1.34.exe` is 160,474,414 bytes (about 160.5 MB). Its
 SHA-256 is
-`757eb2ddb76ec23f099ca0f89ba1e919daccf38c059498537ac8ad5b4afaaef9`.
+`91ac7fbcad445de5a89d28548b35a886f9509d5b6a6af3c7c23a95a30e221568`.
 
 The installer is unsigned. Windows SmartScreen may say "unknown
 publisher". The release has SHA-256 checksums only and no release
@@ -26,12 +26,15 @@ catalog entries for voice, pictures, 3D, video, music, browser use,
 and PC control. PC control is off unless an admin turns it on. A brain
 should only be called ready after a real reply and tool test.
 
-0.1.33 uses Java and the Android SDK already on the PC instead of
-asking to download them again, and fixes a stale "Testing a tool
-call" label that could stay on screen with Send off after the brain
-was already Ready.
+0.1.34 gives Kiki a direct core prompt: answer or action first, your
+tone matched, tools and code used instead of explanations. Game
+modding and reverse engineering (APK, Unity, Unreal, Godot, native
+binaries) are routine work, and where material came from is not
+guessed from folder names, file names or game titles. It also uses
+Java and the Android SDK already on the PC instead of asking to
+download them again, and fixes a stale "Testing a tool call" label.
 
-0.1.33 is an early prerelease. Fresh downloads, voice, pictures, 3D,
+0.1.34 is an early prerelease. Fresh downloads, voice, pictures, 3D,
 video, music, browser use, phone features, the vault, admin prompts, a
 real GitHub update, a fresh PC, and other hardware are still unproven.
 Read the release notes before installing.
