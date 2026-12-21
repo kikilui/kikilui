@@ -2,9 +2,9 @@
 
 Kiki is an assistant who lives on your own Windows PC. Chat, code, make pictures, 3D models, video, and music, and pick a local brain that fits your computer.
 
-Current stable release: Kiki 0.1.59 for Windows.
+Current stable release: Kiki 0.1.60 for Windows.
 
-Download KikiSetup-0.1.59.exe from the latest release. It is 150,302,305 bytes. Its SHA-256 is 460ffd0da5862644900d9106dee84f4bb9b8aadc51203c9184e8868279f4f65d. Check SHA256SUMS.txt before running it.
+Download KikiSetup-0.1.60.exe from the latest release. It is 150,291,106 bytes. Its SHA-256 is ce971a91d685db26bcd912f7fe5254e836ebf49a9507e9f4b229f93e69c1e1ad. Check SHA256SUMS.txt before running it.
 
 The installer is unsigned, so Windows may warn. The installer does not contain a brain or the large optional modules. Setup checks the PC, can test and reuse a compatible brain already on it, and asks before downloading a brain or modules you pick. Song and video setup cards name what they really need and show every model size before anything downloads. Nothing big downloads without your pick.
 
